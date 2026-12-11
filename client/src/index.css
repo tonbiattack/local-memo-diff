@@ -412,6 +412,19 @@ kbd {
   color: #d0e1e7;
   font-weight: 500;
 }
+.sidebar-more {
+  margin: 10px 3px 0;
+  font-size: 10px;
+  line-height: 1.65;
+}
+.sidebar-more a {
+  color: #91a8b0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.sidebar-more a:hover {
+  color: #d0e1e7;
+}
 .local-pulse {
   width: 7px;
   height: 7px;
